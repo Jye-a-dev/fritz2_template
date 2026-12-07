@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env*.local
+!.env.example
+
+# Build & Tooling Outputs
+build/
+dist/
+.gradle/
+.kotlin/
+kotlin-js-store/
+src/jsMain/resources/styles.css
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

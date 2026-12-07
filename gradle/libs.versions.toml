@@ -1,0 +1,17 @@
+[versions]
+kotlin = "2.5.0"
+fritz2 = "1.0-RC21"
+kotlinxSerialization = "1.13.0"
+kotlinxCoroutines = "1.11.0"
+ktlintGradle = "14.2.0"
+ktlintCli = "1.8.0"
+
+[libraries]
+fritz2-core = { module = "dev.fritz2:core", version.ref = "fritz2" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlintGradle" }

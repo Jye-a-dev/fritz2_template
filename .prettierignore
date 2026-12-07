@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.gradle
+.kotlin
+kotlin-js-store
+package-lock.json
+src/jsMain/resources/styles.css
+gradle/wrapper
+gradlew
+gradlew.bat
